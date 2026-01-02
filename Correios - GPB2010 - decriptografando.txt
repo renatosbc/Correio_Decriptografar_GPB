@@ -1,0 +1,59 @@
+(opção: http://ceplivre.com.br/planos)
+(https://www.dicastech.net/banco-de-dados-de-ceps-atualizados-2018/comment-page-1/?unapproved=49671&moderation-hash=22cea7410e7e3988551dbf173d36aa80#comment-49671)
+
+a senha do bando de dados (.mdb) é: «¹½¿¥Ð²þÞ¢§³¼»
+não precisa de usuário
+
+Para transpor de mdb para mysql usei o http://www.bullzip.com/products/a2m/doc/info.php
+
+Exemplo:
+Rua Angelo Dusi (São Bernardo do Campo) - CEP 09770-420
+Campo Log_Key_DNE (tabela Log_Logradouro) = UGBK09EPC4PE90LA
+UG BK 09 EP C4 PE 90 LA
+ 0    9    7   2    5    2    7   0
+
+
+TABELA:
+X8 1
+Z0 2
+1B 3
+3D 4
+4C 5
+2A 6
+09 7
+Y7 8
+5V 9
+UG 0
+
+CN 1
+EP 2
+GR 3
+ID 4
+JS 5
+HQ 6
+FO 7
+DM 8
+BK 9
+AL 0
+
+8X 1
+0Z 2
+B1 3
+D3 4
+C4 5
+A2 6
+90 7
+7Y 8
+V5 9
+GU 0
+
+NC 1
+PE 2
+RG 3
+DI 4
+SJ 5
+QH 6
+OF 7
+MD 8
+KB 9
+LA 0
